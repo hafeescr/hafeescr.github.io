@@ -4,8 +4,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Muhammed Hafees CR — Digital Marketing & Performance Marketing Specialist in the UAE.">
+
 <title>Muhammed Hafees CR | Digital Marketing Portfolio</title>
+
+<meta name="description" content="Muhammed Hafees CR - Digital Marketing and Performance Marketing Specialist in UAE. Paid Media, SEO, GEO, Lead Generation and Analytics.">
 
 <style>
 :root {
@@ -13,14 +15,14 @@
   --orange: #F28D3B;
   --grey: #E6E6E6;
   --charcoal: #5C5F66;
-  --background: #f7f8fa;
-  --white: #ffffff;
+  --light: #F7F8FA;
+  --white: #FFFFFF;
 }
 
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 html {
@@ -30,9 +32,9 @@ html {
 
 body {
   font-family: Arial, Helvetica, sans-serif;
-  background: var(--background);
-  color: #252b38;
-  line-height: 1.65;
+  background: var(--light);
+  color: #252B38;
+  line-height: 1.7;
 }
 
 a {
@@ -41,20 +43,31 @@ a {
 }
 
 .container {
-  width: min(1120px, 90%);
+  width: 90%;
+  max-width: 1150px;
   margin: auto;
 }
+
+section {
+  padding: 85px 0;
+}
+
+.white-section {
+  background: var(--white);
+}
+
+/* NAVIGATION */
 
 nav {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255,255,255,.96);
+  background: rgba(255,255,255,.97);
   border-bottom: 1px solid var(--grey);
 }
 
-.nav-inner {
-  min-height: 72px;
+.nav-content {
+  min-height: 75px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -62,7 +75,7 @@ nav {
 }
 
 .logo {
-  font-size: 22px;
+  font-size: 24px;
   font-weight: 900;
   color: var(--navy);
 }
@@ -89,9 +102,9 @@ nav {
 
 .button {
   display: inline-block;
-  padding: 12px 20px;
   background: var(--orange);
   color: white;
+  padding: 12px 22px;
   border-radius: 30px;
   font-size: 13px;
   font-weight: bold;
@@ -99,8 +112,8 @@ nav {
 }
 
 .button:hover {
+  opacity: .88;
   transform: translateY(-2px);
-  opacity: .9;
 }
 
 .button-outline {
@@ -109,9 +122,11 @@ nav {
   color: var(--navy);
 }
 
+/* HERO */
+
 .hero {
-  padding: 90px 0;
-  background: linear-gradient(120deg, #fff, #f0f2f7 75%, #fff1e5);
+  padding: 100px 0;
+  background: linear-gradient(120deg, white, #F0F2F7, #FFF1E5);
 }
 
 .hero-grid {
@@ -130,10 +145,10 @@ nav {
 }
 
 h1 {
-  font-size: clamp(42px, 6vw, 70px);
-  line-height: 1.05;
-  letter-spacing: -3px;
   color: var(--navy);
+  font-size: clamp(42px, 6vw, 68px);
+  line-height: 1.08;
+  letter-spacing: -2.5px;
   margin: 20px 0;
 }
 
@@ -142,15 +157,15 @@ h1 span {
 }
 
 .hero-description {
-  font-size: 17px;
   color: var(--charcoal);
+  font-size: 17px;
   max-width: 650px;
 }
 
 .actions {
   display: flex;
-  gap: 12px;
   flex-wrap: wrap;
+  gap: 12px;
   margin-top: 28px;
 }
 
@@ -158,14 +173,15 @@ h1 span {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 22px;
+  margin-top: 20px;
 }
 
 .tag {
-  background: white;
-  border: 1px solid var(--grey);
-  color: var(--navy);
+  display: inline-block;
   padding: 6px 11px;
+  border: 1px solid var(--grey);
+  background: white;
+  color: var(--navy);
   border-radius: 30px;
   font-size: 11px;
   font-weight: bold;
@@ -174,53 +190,47 @@ h1 span {
 .hero-card {
   background: var(--navy);
   color: white;
-  padding: 32px;
   border-radius: 22px;
+  padding: 35px;
 }
 
 .monogram {
-  width: 62px;
-  height: 62px;
+  width: 65px;
+  height: 65px;
   display: grid;
   place-items: center;
   background: var(--orange);
   border-radius: 16px;
-  font-size: 23px;
+  font-size: 25px;
   font-weight: 900;
-  margin-bottom: 24px;
+  margin-bottom: 25px;
 }
 
 .hero-card h2 {
-  font-size: 24px;
-  line-height: 1.25;
-  margin-bottom: 14px;
+  font-size: 25px;
+  line-height: 1.3;
+  margin: 12px 0;
 }
 
 .hero-card p {
-  color: #d5dbe5;
+  color: #D5DBE5;
   font-size: 14px;
 }
 
-.section {
-  padding: 78px 0;
-}
-
-.white {
-  background: white;
-}
+/* SECTION HEADINGS */
 
 .section-heading {
   display: flex;
   justify-content: space-between;
   align-items: end;
   gap: 30px;
-  margin-bottom: 32px;
+  margin-bottom: 35px;
 }
 
 .section-heading h2 {
-  font-size: clamp(30px, 4vw, 43px);
   color: var(--navy);
-  line-height: 1.15;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.2;
   letter-spacing: -1.5px;
   margin-top: 8px;
 }
@@ -231,27 +241,43 @@ h1 span {
   font-size: 14px;
 }
 
+/* CARDS */
+
 .grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 17px;
+  gap: 18px;
 }
 
 .card {
   background: white;
   border: 1px solid var(--grey);
   border-radius: 17px;
-  padding: 24px;
+  padding: 25px;
+  transition: .2s;
 }
 
-.white .card {
-  background: var(--background);
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--orange);
+}
+
+.white-section .card {
+  background: var(--light);
+}
+
+.card-label {
+  color: var(--orange);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
 }
 
 .card h3 {
   color: var(--navy);
-  font-size: 17px;
-  margin: 9px 0;
+  font-size: 18px;
+  margin: 10px 0;
 }
 
 .card p,
@@ -266,92 +292,80 @@ h1 span {
 }
 
 .card li {
-  margin: 5px 0;
-}
-
-.card-label {
-  color: var(--orange);
-  font-size: 10px;
-  font-weight: 900;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
+  margin: 6px 0;
 }
 
 .project-card {
-  border-top: 5px solid var(--orange);
+  border-top: 4px solid var(--orange);
 }
 
-.note {
-  background: white;
-  border: 1px dashed #cbd1dc;
-  border-radius: 14px;
-  padding: 18px;
-  margin-top: 20px;
-  font-size: 13px;
-  color: var(--charcoal);
-}
-
-.note strong {
-  color: var(--navy);
-}
+/* PERFORMANCE CASE STUDY */
 
 .case-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 18px;
+  gap: 20px;
 }
 
 .dark-card {
   background: var(--navy);
   color: white;
+  padding: 32px;
   border-radius: 20px;
-  padding: 30px;
 }
 
 .dark-card h3 {
-  font-size: 25px;
-  line-height: 1.2;
+  font-size: 26px;
+  line-height: 1.3;
   margin: 12px 0;
 }
 
 .dark-card p {
-  font-size: 13px;
-  color: #d5dbe5;
+  color: #D5DBE5;
+  font-size: 14px;
 }
 
 .detail-card {
   background: white;
   border: 1px solid var(--grey);
   border-radius: 20px;
-  padding: 28px;
+  padding: 30px;
 }
 
 .detail-card h3 {
   color: var(--navy);
-  margin-bottom: 12px;
+  margin-bottom: 15px;
 }
 
 .detail-card li {
   color: var(--charcoal);
   font-size: 13px;
-  margin: 9px 0;
+  margin: 10px 0;
+}
+
+/* CREATIVE LINKS */
+
+.subheading {
+  color: var(--navy);
+  font-size: 19px;
+  margin: 35px 0 16px;
 }
 
 .links-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 11px;
+  gap: 12px;
 }
 
 .sample-link {
   display: block;
   background: white;
   border: 1px solid var(--grey);
-  padding: 15px;
   border-radius: 12px;
-  font-size: 12px;
-  font-weight: bold;
+  padding: 16px;
   color: var(--navy);
+  font-size: 13px;
+  font-weight: bold;
   transition: .2s;
 }
 
@@ -360,11 +374,21 @@ h1 span {
   transform: translateY(-2px);
 }
 
-.subheading {
-  color: var(--navy);
-  font-size: 17px;
-  margin: 30px 0 15px;
+.note {
+  background: white;
+  border: 1px dashed #CBD1DC;
+  border-radius: 13px;
+  padding: 18px;
+  margin-top: 22px;
+  color: var(--charcoal);
+  font-size: 13px;
 }
+
+.note strong {
+  color: var(--navy);
+}
+
+/* EXPERIENCE */
 
 .timeline {
   border-left: 2px solid var(--grey);
@@ -374,7 +398,7 @@ h1 span {
 
 .timeline-item {
   position: relative;
-  margin-bottom: 28px;
+  margin-bottom: 30px;
 }
 
 .timeline-item::before {
@@ -396,8 +420,8 @@ h1 span {
 
 .timeline-item h3 {
   color: var(--navy);
-  margin: 4px 0;
-  font-size: 17px;
+  font-size: 18px;
+  margin: 5px 0;
 }
 
 .timeline-item p {
@@ -405,58 +429,62 @@ h1 span {
   font-size: 13px;
 }
 
+/* AWARD */
+
 .award {
   background: var(--navy);
   color: white;
-  padding: 32px;
+  padding: 35px;
   border-radius: 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 20px;
+  gap: 25px;
 }
 
 .award h3 {
-  font-size: 23px;
-  margin: 7px 0;
+  font-size: 25px;
+  margin: 10px 0;
 }
 
 .award p {
-  color: #d5dbe5;
-  font-size: 13px;
+  color: #D5DBE5;
+  font-size: 14px;
 }
+
+/* CONTACT */
 
 .contact {
   background: var(--navy);
   color: white;
-  padding: 75px 0;
 }
 
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 40px;
+  gap: 45px;
 }
 
 .contact h2 {
-  font-size: clamp(34px, 4vw, 48px);
-  line-height: 1.1;
-  margin: 12px 0;
+  font-size: clamp(35px, 5vw, 49px);
+  line-height: 1.15;
+  margin: 15px 0;
 }
 
 .contact p {
-  color: #d5dbe5;
-  margin-bottom: 22px;
+  color: #D5DBE5;
+  margin-bottom: 25px;
 }
 
 .contact-links {
   display: grid;
-  gap: 11px;
+  gap: 12px;
 }
 
 .contact-links a {
-  border: 1px solid #ffffff40;
-  padding: 14px;
+  display: block;
+  border: 1px solid #FFFFFF40;
+  padding: 15px;
   border-radius: 11px;
   font-size: 13px;
 }
@@ -465,14 +493,18 @@ h1 span {
   border-color: var(--orange);
 }
 
+/* FOOTER */
+
 footer {
   background: #182238;
-  color: #aab2c2;
-  padding: 22px 0;
-  font-size: 11px;
+  color: #AAB2C2;
+  padding: 23px 0;
+  font-size: 12px;
 }
 
-@media(max-width:850px) {
+/* MOBILE */
+
+@media(max-width: 850px) {
   .hero-grid,
   .case-grid,
   .contact-grid {
@@ -502,28 +534,31 @@ footer {
   }
 }
 
-@media(max-width:560px) {
+@media(max-width: 560px) {
+  section {
+    padding: 60px 0;
+  }
+
   .grid,
   .links-grid {
     grid-template-columns: 1fr;
   }
 
-  .nav-inner {
+  .hero {
+    padding: 65px 0;
+  }
+
+  .nav-content {
+    padding: 12px 0;
     align-items: flex-start;
-    padding: 14px 0;
   }
 
   .nav-links {
+    gap: 8px;
+  }
+
+  .nav-links a {
     font-size: 10px;
-    gap: 9px;
-  }
-
-  .hero {
-    padding: 60px 0;
-  }
-
-  .section {
-    padding: 55px 0;
   }
 
   .award {
@@ -531,7 +566,7 @@ footer {
   }
 
   .award .button {
-    margin-top: 16px;
+    margin-top: 18px;
   }
 }
 </style>
@@ -539,9 +574,12 @@ footer {
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
-  <div class="container nav-inner">
-    <a class="logo" href="#home">HAFEES<span>.</span></a>
+  <div class="container nav-content">
+
+    <a href="#home" class="logo">HAFEES<span>.</span></a>
 
     <div class="nav-links">
       <a href="#expertise">Expertise</a>
@@ -552,11 +590,12 @@ footer {
       <a href="#contact">Contact</a>
     </div>
 
-    <a class="button nav-button" href="#contact">Let's connect</a>
+    <a href="#contact" class="button nav-button">Let's Connect</a>
+
   </div>
 </nav>
 
-<!-- HERO -->
+<!-- HERO SECTION -->
 
 <header class="hero" id="home">
   <div class="container hero-grid">
@@ -571,15 +610,17 @@ footer {
 
       <p class="hero-description">
         I'm Muhammed Hafees CR, a Digital Marketing & Performance
-        Marketing Specialist focused on paid media, SEO, lead generation,
-        analytics and content that moves businesses forward.
+        Marketing Specialist focused on paid media, SEO, GEO,
+        lead generation, analytics and content marketing.
       </p>
 
       <div class="actions">
-        <a class="button" href="#projects">Explore my work</a>
-        <a class="button button-outline"
-           href="https://www.linkedin.com/in/hafeescr/"
-           target="_blank" rel="noopener noreferrer">
+        <a href="#projects" class="button">Explore My Work</a>
+
+        <a href="https://www.linkedin.com/in/hafeescr/"
+           class="button button-outline"
+           target="_blank"
+           rel="noopener noreferrer">
           LinkedIn Profile ↗
         </a>
       </div>
@@ -589,54 +630,59 @@ footer {
         <span class="tag">SEO & GEO</span>
         <span class="tag">Lead Generation</span>
         <span class="tag">GA4 & GTM</span>
-        <span class="tag">Creative Content</span>
+        <span class="tag">Content Creation</span>
       </div>
     </div>
 
-    <aside class="hero-card">
+    <div class="hero-card">
       <div class="monogram">MH</div>
-      <div class="eyebrow">What I bring</div>
-      <h2>Strategy, execution and optimisation across the digital journey.</h2>
+
+      <div class="eyebrow">My Approach</div>
+
+      <h2>Strategy. Execution. Optimisation.</h2>
+
       <p>
-        From finding the right audience and building campaigns to
-        improving search visibility, tracking outcomes and supporting
-        sales teams.
+        I work across the digital marketing process,
+        from identifying audiences and planning campaigns
+        to improving search visibility, tracking outcomes
+        and supporting business growth.
       </p>
 
       <div class="tags">
-        <span class="tag">Multi-channel campaigns</span>
-        <span class="tag">End-to-end execution</span>
-        <span class="tag">Measurement-led</span>
+        <span class="tag">Multi-channel Marketing</span>
+        <span class="tag">Performance Focus</span>
+        <span class="tag">Analytics</span>
       </div>
-    </aside>
+    </div>
 
   </div>
 </header>
 
 <!-- EXPERTISE -->
 
-<section class="section white" id="expertise">
+<section class="white-section" id="expertise">
   <div class="container">
 
     <div class="section-heading">
       <div>
-        <div class="eyebrow">Capabilities</div>
-        <h2>What I work on</h2>
+        <div class="eyebrow">What I Do</div>
+        <h2>Areas of Expertise</h2>
       </div>
+
       <p>
-        A practical mix of performance marketing, search optimisation,
-        content production and measurement.
+        Practical digital marketing skills across paid advertising,
+        search, analytics, creative production and lead generation.
       </p>
     </div>
 
     <div class="grid">
 
-      <article class="card">
-        <div class="card-label">01 · Paid Media</div>
-        <h3>Performance Marketing</h3>
+      <div class="card">
+        <div class="card-label">01 · Advertising</div>
+        <h3>Paid Media & Performance Marketing</h3>
         <p>
-          Campaign planning, audience targeting, budget management,
-          testing and optimisation across paid channels.
+          Campaign strategy, setup, targeting, optimisation,
+          retargeting and lead generation.
         </p>
         <div class="tags">
           <span class="tag">Meta Ads</span>
@@ -646,14 +692,14 @@ footer {
           <span class="tag">Reddit Ads</span>
           <span class="tag">TikTok Ads</span>
         </div>
-      </article>
+      </div>
 
-      <article class="card">
+      <div class="card">
         <div class="card-label">02 · Search</div>
         <h3>SEO & GEO</h3>
         <p>
-          Search intent research, technical and on-page reviews,
-          content optimisation and organic visibility improvements.
+          Search optimisation, keyword research, technical reviews,
+          content optimisation and organic visibility.
         </p>
         <div class="tags">
           <span class="tag">Keyword Research</span>
@@ -662,61 +708,60 @@ footer {
           <span class="tag">Off-page SEO</span>
           <span class="tag">GEO</span>
         </div>
-      </article>
+      </div>
 
-      <article class="card">
+      <div class="card">
         <div class="card-label">03 · Measurement</div>
         <h3>Analytics & Tracking</h3>
         <p>
-          Measurement foundations to understand campaign activity,
-          traffic sources and conversion journeys.
+          Campaign measurement, traffic analysis and conversion
+          tracking foundations.
         </p>
         <div class="tags">
           <span class="tag">GA4</span>
-          <span class="tag">Google Tag Manager</span>
+          <span class="tag">GTM</span>
           <span class="tag">Meta Pixel</span>
           <span class="tag">UTM Tracking</span>
           <span class="tag">Conversion Tracking</span>
         </div>
-      </article>
+      </div>
 
-      <article class="card">
-        <div class="card-label">04 · Social</div>
-        <h3>Content & Social Media</h3>
+      <div class="card">
+        <div class="card-label">04 · Social Media</div>
+        <h3>Content & Social Media Marketing</h3>
         <p>
-          Content planning, platform management, copywriting and
-          creative production for digital channels.
+          Content calendars, platform management, copywriting,
+          social media campaigns and publishing.
         </p>
         <div class="tags">
-          <span class="tag">Content Calendars</span>
+          <span class="tag">Content Planning</span>
           <span class="tag">Social Media</span>
           <span class="tag">Copywriting</span>
           <span class="tag">Canva</span>
-          <span class="tag">CapCut</span>
         </div>
-      </article>
+      </div>
 
-      <article class="card">
-        <div class="card-label">05 · Creative</div>
-        <h3>Video & Graphic Content</h3>
+      <div class="card">
+        <div class="card-label">05 · Production</div>
+        <h3>Graphic Design & Video Editing</h3>
         <p>
-          Short-form video editing, social media creatives,
-          promotional designs and campaign assets.
+          Social media graphics, promotional creatives,
+          short-form videos and campaign content.
         </p>
         <div class="tags">
+          <span class="tag">Canva</span>
+          <span class="tag">CapCut</span>
           <span class="tag">Reels</span>
           <span class="tag">Video Editing</span>
-          <span class="tag">Graphic Design</span>
-          <span class="tag">Creative Briefs</span>
         </div>
-      </article>
+      </div>
 
-      <article class="card">
+      <div class="card">
         <div class="card-label">06 · Business Support</div>
-        <h3>Lead & Sales Support</h3>
+        <h3>Lead Generation & Sales Coordination</h3>
         <p>
           Prospect outreach, meeting booking, lead follow-up
-          coordination and collaboration with sales teams.
+          coordination and sales team support.
         </p>
         <div class="tags">
           <span class="tag">Lead Generation</span>
@@ -724,7 +769,7 @@ footer {
           <span class="tag">CRM</span>
           <span class="tag">Team Coordination</span>
         </div>
-      </article>
+      </div>
 
     </div>
   </div>
@@ -732,99 +777,111 @@ footer {
 
 <!-- PROJECTS -->
 
-<section class="section" id="projects">
+<section id="projects">
   <div class="container">
 
     <div class="section-heading">
       <div>
-        <div class="eyebrow">Selected Work</div>
-        <h2>Projects & practical experience</h2>
+        <div class="eyebrow">Selected Projects</div>
+        <h2>SEO & Digital Marketing Work</h2>
       </div>
+
       <p>
-        SEO, website analysis, e-commerce optimisation and marketing
-        projects drawn from my previous portfolio.
+        Examples of website audits, keyword research,
+        content optimisation, competitor analysis and e-commerce SEO.
       </p>
     </div>
 
     <div class="grid">
 
-      <article class="card project-card">
+      <div class="card project-card">
         <div class="card-label">Website Audit</div>
         <h3>Offenso Hackers Academy</h3>
-        <p>Website review completed during my internship at Dotcom Creativez.</p>
+        <p>
+          Website audit covering performance, user experience
+          and SEO effectiveness.
+        </p>
         <ul>
-          <li>Reviewed website performance and user experience.</li>
-          <li>Assessed SEO effectiveness.</li>
-          <li>Prepared actionable recommendations.</li>
+          <li>Website performance review.</li>
+          <li>SEO effectiveness assessment.</li>
+          <li>Actionable website recommendations.</li>
         </ul>
-      </article>
+      </div>
 
-      <article class="card project-card">
+      <div class="card project-card">
         <div class="card-label">Keyword Research & Blog SEO</div>
         <h3>Dotin Digital Academy</h3>
-        <p>Search and blog optimisation work.</p>
+        <p>
+          Keyword research and blog content optimisation.
+        </p>
         <ul>
-          <li>Researched relevant keywords.</li>
-          <li>Reviewed headings, meta tags and keyword integration.</li>
-          <li>Focused on readability, visuals and internal links.</li>
+          <li>Keyword volume and competition research.</li>
+          <li>Blog optimisation.</li>
+          <li>Focus keyword and search snippet review.</li>
         </ul>
-      </article>
+      </div>
 
-      <article class="card project-card">
-        <div class="card-label">SEO Research</div>
+      <div class="card project-card">
+        <div class="card-label">Keyword Research</div>
         <h3>The Magic Lamp</h3>
-        <p>Keyword research to support search visibility and content planning.</p>
+        <p>
+          Keyword research and search opportunity analysis.
+        </p>
         <ul>
-          <li>Identified relevant search terms.</li>
-          <li>Reviewed search volume and competition.</li>
-          <li>Considered audience intent and content relevance.</li>
+          <li>Relevant keyword identification.</li>
+          <li>Search volume and competition analysis.</li>
+          <li>Content relevance and search intent.</li>
         </ul>
-      </article>
+      </div>
 
-      <article class="card project-card">
+      <div class="card project-card">
         <div class="card-label">Off-page SEO</div>
         <h3>Futurix Academy</h3>
         <p>
-          Off-page SEO activity for “Data Science Course in Kerala”.
+          Off-page SEO for the keyword
+          "Data Science Course in Kerala".
         </p>
         <ul>
-          <li>Image, PPT and bookmark submissions.</li>
-          <li>Classified and article submissions.</li>
-          <li>Earlier portfolio recorded movement to the second SERP page.</li>
+          <li>Image and PPT submissions.</li>
+          <li>Bookmark and classified submissions.</li>
+          <li>Article submissions.</li>
+          <li>Previous portfolio recorded a second-page ranking.</li>
         </ul>
-      </article>
+      </div>
 
-      <article class="card project-card">
+      <div class="card project-card">
         <div class="card-label">Competitor Analysis</div>
         <h3>Jerry's Educare</h3>
-        <p>Competitor research for a study-abroad consultancy.</p>
+        <p>
+          Competitor analysis for a study-abroad consultancy.
+        </p>
         <ul>
-          <li>Reviewed competitor strengths and weaknesses.</li>
-          <li>Identified market opportunities.</li>
-          <li>Organised findings to inform marketing direction.</li>
+          <li>Competitor strengths and weaknesses.</li>
+          <li>Market opportunities.</li>
+          <li>Marketing research and analysis.</li>
         </ul>
-      </article>
+      </div>
 
-      <article class="card project-card">
+      <div class="card project-card">
         <div class="card-label">E-commerce SEO</div>
         <h3>Shopify Product Optimisation</h3>
         <p>
-          Product content for a learning laptop, fish-catching toy
-          and alphabet jigsaw puzzle.
+          SEO product content for a learning laptop,
+          fish-catching toy and alphabet jigsaw puzzle.
         </p>
         <ul>
-          <li>Conducted product keyword research.</li>
-          <li>Wrote SEO-friendly titles and descriptions.</li>
-          <li>Focused on relevance, clarity and search intent.</li>
+          <li>Product keyword research.</li>
+          <li>SEO-friendly titles.</li>
+          <li>Product descriptions.</li>
         </ul>
-      </article>
+      </div>
 
     </div>
 
     <div class="note">
-      <strong>Project evidence:</strong>
-      Screenshots and original work samples can be added to these
-      project cards later. No confidential Vesta materials are displayed.
+      <strong>Project samples:</strong>
+      These cards describe the projects. Original screenshots
+      and approved work samples can be added later.
     </div>
 
   </div>
@@ -832,102 +889,115 @@ footer {
 
 <!-- PERFORMANCE MARKETING -->
 
-<section class="section white" id="performance">
+<section class="white-section" id="performance">
   <div class="container">
 
     <div class="section-heading">
       <div>
-        <div class="eyebrow">Performance Marketing</div>
-        <h2>Campaign thinking & measurement</h2>
+        <div class="eyebrow">Paid Media</div>
+        <h2>Performance Marketing Experience</h2>
       </div>
+
       <p>
-        Clear objectives, relevant audiences, structured testing
-        and practical measurement.
+        Campaign planning and execution focused on lead generation,
+        audience targeting and optimisation.
       </p>
     </div>
 
     <div class="case-grid">
 
       <div class="dark-card">
-        <div class="eyebrow">Anonymised Experience</div>
+        <div class="eyebrow">Anonymised Case Study</div>
+
         <h3>Paid acquisition for a confidential UAE business</h3>
+
         <p>
-          Hands-on experience supporting lead-generation campaigns
-          in a confidential business environment. Company-specific
-          figures and campaign assets are intentionally not included
-          in this public portfolio.
+          Hands-on experience supporting paid lead-generation
+          campaigns in a confidential business environment.
+          Company-specific figures, internal reports and campaign
+          assets are intentionally excluded from this public portfolio.
         </p>
+
         <div class="tags">
           <span class="tag">Meta Ads</span>
           <span class="tag">Lead Forms</span>
-          <span class="tag">Audience Targeting</span>
+          <span class="tag">Targeting</span>
           <span class="tag">Optimisation</span>
         </div>
       </div>
 
       <div class="detail-card">
-        <h3>My campaign responsibilities</h3>
+        <h3>Campaign Responsibilities</h3>
+
         <ul>
-          <li>Translate business objectives into campaign goals and channel plans.</li>
-          <li>Set up campaigns, audiences, placements and lead forms.</li>
-          <li>Monitor delivery and optimise targeting and creative direction.</li>
-          <li>Organise lead data and coordinate follow-up with sales teams.</li>
-          <li>Use tracking and reporting processes to understand performance.</li>
+          <li>Campaign strategy and planning.</li>
+          <li>Campaign setup and audience targeting.</li>
+          <li>Lead form campaign execution.</li>
+          <li>Campaign monitoring and optimisation.</li>
+          <li>Lead data organisation and tracking.</li>
+          <li>Sales team coordination and follow-up support.</li>
+          <li>Performance review and reporting.</li>
         </ul>
-        <p style="font-size:11px;color:#8992a2;margin-top:18px">
-          No client names, internal screenshots, unpublished creatives
-          or restricted performance data are shown.
+
+        <p style="font-size:11px;color:#8992A2;margin-top:18px">
+          Public information only. No confidential client details,
+          internal screenshots or restricted campaign results.
         </p>
       </div>
 
     </div>
+
   </div>
 </section>
 
-<!-- CREATIVE WORK -->
+<!-- CREATIVE PORTFOLIO -->
 
-<section class="section" id="creative">
+<section id="creative">
   <div class="container">
 
     <div class="section-heading">
       <div>
-        <div class="eyebrow">Creative Work</div>
-        <h2>Selected designs & published content</h2>
+        <div class="eyebrow">Creative Portfolio</div>
+        <h2>Designs & Published Content</h2>
       </div>
+
       <p>
-        A curated selection is more useful than an unfiltered archive.
-        Open the original work through these links.
+        Selected creative work and public LinkedIn publications.
+        Open each link to view the original material.
       </p>
     </div>
 
-    <h3 class="subheading">Canva Design Links</h3>
+    <h3 class="subheading">Canva Design Portfolio</h3>
+
     <div class="links-grid" id="canva-links"></div>
 
     <h3 class="subheading">LinkedIn Publications</h3>
+
     <div class="links-grid" id="linkedin-links"></div>
 
     <div class="note">
       <strong>Future update:</strong>
-      Vesta advertising creatives are deliberately reserved for
-      a later update and are not included in this public version.
+      Additional creative work can be added here when the materials
+      are approved for public sharing.
     </div>
 
   </div>
 </section>
 
-<!-- EXPERIENCE -->
+<!-- PROFESSIONAL EXPERIENCE -->
 
-<section class="section white" id="experience">
+<section class="white-section" id="experience">
   <div class="container">
 
     <div class="section-heading">
       <div>
-        <div class="eyebrow">Background</div>
-        <h2>Professional experience</h2>
+        <div class="eyebrow">Career</div>
+        <h2>Professional Experience</h2>
       </div>
+
       <p>
-        Digital marketing execution, SEO, social media,
-        campaign support and small-business marketing.
+        My professional journey across digital marketing,
+        SEO, social media and business marketing.
       </p>
     </div>
 
@@ -935,62 +1005,76 @@ footer {
 
       <div class="timeline-item">
         <small>FEB 2025 – NOV 2026 · UAE</small>
+
         <h3>Digital Marketing & Performance Marketing — Confidential Organisation</h3>
+
         <p>
-          Worked across paid media, SEO, lead generation, product marketing,
-          analytics, content and sales coordination. Public details are
-          intentionally limited to protect confidentiality.
+          Worked across paid media, SEO, lead generation,
+          product marketing, analytics, content and sales coordination.
+          Public details are limited to protect confidentiality.
         </p>
       </div>
 
       <div class="timeline-item">
         <small>DEC 2024 – FEB 2025</small>
+
         <h3>Digital Marketing Executive — Hire Mate</h3>
+
         <p>
-          Digital marketing role contributing to practical campaign
-          and online marketing activities.
+          Digital marketing experience supporting online marketing
+          activities and campaign execution.
         </p>
       </div>
 
       <div class="timeline-item">
         <small>JUN 2024 – DEC 2024</small>
+
         <h3>Digital Marketing Intern — Dotcom Creativez</h3>
+
         <p>
-          Website audits, SEO research, blog optimisation and
-          social media campaign activities for client projects.
+          Website audits, keyword research, blog optimisation
+          and SEO activities for client projects.
         </p>
       </div>
 
       <div class="timeline-item">
         <small>OCT 2023 – MAR 2024</small>
+
         <h3>Co-Founder & Social Media Marketer — Cantik Cakes</h3>
+
         <p>
-          Supported social media marketing and seasonal promotional
-          activity for a small business.
+          Supported social media marketing and promotional
+          activities for a small business.
         </p>
       </div>
 
     </div>
+
   </div>
 </section>
 
 <!-- AWARD -->
 
-<section class="section" id="recognition">
+<section id="award">
   <div class="container">
 
     <div class="section-heading">
       <div>
         <div class="eyebrow">Recognition</div>
-        <h2>Award</h2>
+        <h2>Award & Achievement</h2>
       </div>
     </div>
 
     <div class="award">
+
       <div>
         <div class="eyebrow">UAE · 2025</div>
+
         <h3>Outstanding Marketing Executive of the Year</h3>
-        <p>International Business Magazine · Award Winner, 2025</p>
+
+        <p>
+          International Business Magazine · 2025
+        </p>
       </div>
 
       <a class="button"
@@ -999,6 +1083,7 @@ footer {
          rel="noopener noreferrer">
         View Award ↗
       </a>
+
     </div>
 
   </div>
@@ -1010,40 +1095,60 @@ footer {
   <div class="container contact-grid">
 
     <div>
-      <div class="eyebrow">Get in touch</div>
-      <h2>Let's build something that performs.</h2>
+      <div class="eyebrow">Contact</div>
+
+      <h2>Let's create meaningful digital growth.</h2>
+
       <p>
-        Open to digital marketing, performance marketing, SEO
-        and lead-generation opportunities across the UAE.
+        Open to digital marketing, performance marketing,
+        SEO and lead-generation opportunities across the UAE.
       </p>
 
       <a class="button" href="mailto:hafeescr@gmail.com">
-        Email Me
+        Contact Me
       </a>
     </div>
 
     <div class="contact-links">
-      <a href="mailto:hafeescr@gmail.com">✉ &nbsp; hafeescr@gmail.com</a>
-      <a href="tel:+971545461423">☎ &nbsp; +971 54 546 1423</a>
-      <a href="https://wa.me/971545461423" target="_blank" rel="noopener noreferrer">
-        ◉ &nbsp; WhatsApp
+
+      <a href="mailto:hafeescr@gmail.com">
+        ✉ &nbsp; hafeescr@gmail.com
       </a>
-      <a href="https://www.linkedin.com/in/hafeescr/" target="_blank" rel="noopener noreferrer">
-        in &nbsp; LinkedIn Profile
+
+      <a href="tel:+971545461423">
+        ☎ &nbsp; +971 54 546 1423
       </a>
+
+      <a href="https://wa.me/971545461423"
+         target="_blank"
+         rel="noopener noreferrer">
+        WhatsApp ↗
+      </a>
+
+      <a href="https://www.linkedin.com/in/hafeescr/"
+         target="_blank"
+         rel="noopener noreferrer">
+        LinkedIn Profile ↗
+      </a>
+
     </div>
 
   </div>
 </section>
 
+<!-- FOOTER -->
+
 <footer>
   <div class="container">
-    © <span id="year"></span> Muhammed Hafees CR ·
+    © <span id="year"></span> Muhammed Hafees CR.
     Digital Marketing & Performance Marketing Specialist · UAE
   </div>
 </footer>
 
+<!-- LINK DATA -->
+
 <script>
+
 const canvaDesigns = [
   "https://canva.link/g1ycbcvipciqc24",
   "https://canva.link/ag99iitahnyv6pa",
@@ -1091,7 +1196,7 @@ document.getElementById("canva-links").innerHTML =
        href="${url}"
        target="_blank"
        rel="noopener noreferrer">
-       Canva Design ${String(index + 1).padStart(2, "0")} ↗
+      Canva Design ${String(index + 1).padStart(2, "0")} ↗
     </a>
   `).join("");
 
@@ -1101,12 +1206,13 @@ document.getElementById("linkedin-links").innerHTML =
        href="https://www.linkedin.com/feed/update/urn:li:activity:${id}"
        target="_blank"
        rel="noopener noreferrer">
-       LinkedIn Publication ${String(index + 1).padStart(2, "0")} ↗
+      LinkedIn Publication ${String(index + 1).padStart(2, "0")} ↗
     </a>
   `).join("");
 
 document.getElementById("year").textContent =
   new Date().getFullYear();
+
 </script>
 
 </body>
